@@ -10,7 +10,13 @@ Além disso, o projeto aborda conceitos de monitoramento de eventos, comunicaç�
 
 A parte prática busca desenvolver conhecimentos sobre segurança da informação, funcionamento de mecanismos de comunicação e medidas de prevenção contra ataques que possam comprometer arquivos pessoais ou confidenciais.
 
-> **Importante:** Todo o projeto deve ser executado exclusivamente em um ambiente de laboratório, utilizando arquivos fictícios, dados simulados e contas de e-mail controladas pelo desenvolvedor. Não utilize documentos pessoais ou informações reais.
+---
+
+## 💻 Ambiente de Testes
+
+- **Sistema Operacional:** Ubuntu 24.04 LTS / Máquina Virtual isolada
+- **Rede:** Ambiente controlado (sem exposição a dados reais)
+- **Execução:** Local, utilizando apenas arquivos fictícios e credenciais de teste via variáveis de ambiente
 
 ---
 
@@ -66,8 +72,6 @@ Sua principal finalidade neste projeto é possibilitar uma execução com interf
 | `.py` | Executa o código Python normalmente, podendo abrir uma janela de console no Windows. |
 | `.pyw` | Executa o código Python sem abrir automaticamente uma janela de console no Windows. |
 
-> **Observação:** A extensão `.pyw` não transforma um programa em uma aplicação gráfica automaticamente. Para apresentar botões, janelas e outros elementos visuais, é necessário desenvolver uma interface gráfica utilizando ferramentas como `tkinter`.
-
 ### 6. Criação do arquivo `descriptografar.py`
 Após estudar o processo de criptografia, será criado o arquivo `descriptografar.py`.
 
@@ -109,8 +113,6 @@ O projeto apresenta três parâmetros relacionados à comunicação:
 | `EMAIL_DESTINO` | Identifica o endereço de e-mail autorizado a receber os relatórios da simulação. |
 | `SENHA_EMAIL` | Representa a credencial de autenticação utilizada na conexão com o serviço de e-mail. |
 
-> As credenciais devem ser mantidas protegidas, preferencialmente utilizando variáveis de ambiente, sem serem armazenadas diretamente no código ou publicadas no GitHub.
-
 #### Entendendo as funções e os recursos
 
 | Função ou recurso | Finalidade |
@@ -144,8 +146,6 @@ O estudo permite compreender:
 - O agendamento de tarefas automáticas.
 - Os riscos relacionados à transmissão não autorizada de informações.
 - A importância da proteção de credenciais e dados confidenciais.
-
-> **Importante:** A demonstração deve utilizar somente eventos de teclado simulados, sem capturar a digitação real do usuário, e relatórios fictícios enviados para uma conta de laboratório controlada pelo próprio desenvolvedor.
 
 ---
 
@@ -221,4 +221,4 @@ Ao estudar os processos de criptografia e descriptografia, comunicação por e-m
 
 Além disso, o desenvolvimento permite conhecer mecanismos utilizados na proteção de dados, compreender a importância da segurança das credenciais e identificar comportamentos que podem indicar atividades suspeitas.
 
-> Conhecimento em cibersegurança não é apenas aprender como os ataques funcionam, mas principalmente entender como se proteger deles.
+Conhecimento em cibersegurança não é apenas aprender como os ataques funcionam, mas principalmente entender como se proteger deles.
